@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/raw/
+data/processed/
+outputs/figures/
+outputs/models/
+outputs/reports/
+outputs/pipeline.log
+.DS_Store
+*.zip
